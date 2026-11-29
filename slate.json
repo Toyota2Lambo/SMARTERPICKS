@@ -1,133 +1,7 @@
 {
-  "date": "November 28, 2026",
-  "generated_at": "2026-11-28T12:49:06.178260",
+  "date": "November 29, 2026",
+  "generated_at": "2026-11-29T13:06:33.641062",
   "games": [
-    {
-      "league": "NHL",
-      "time": "4:10 PM ET",
-      "away_team": "Montréal Canadiens",
-      "home_team": "Vegas Golden Knights",
-      "commence_time": "2026-11-28T21:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "5:10 PM ET",
-      "away_team": "Orlando Magic",
-      "home_team": "Washington Wizards",
-      "commence_time": "2026-11-28T22:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "6:10 PM ET",
-      "away_team": "Brooklyn Nets",
-      "home_team": "Charlotte Hornets",
-      "commence_time": "2026-11-28T23:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "6:10 PM ET",
-      "away_team": "Tampa Bay Lightning",
-      "home_team": "Florida Panthers",
-      "commence_time": "2026-11-28T23:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Calgary Flames",
-      "home_team": "New York Rangers",
-      "commence_time": "2026-11-29T00:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Ottawa Senators",
-      "home_team": "Carolina Hurricanes",
-      "commence_time": "2026-11-29T00:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Nashville Predators",
-      "home_team": "Detroit Red Wings",
-      "commence_time": "2026-11-29T00:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Winnipeg Jets",
-      "home_team": "New Jersey Devils",
-      "commence_time": "2026-11-29T00:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Toronto Maple Leafs",
-      "home_team": "Pittsburgh Penguins",
-      "commence_time": "2026-11-29T00:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Washington Capitals",
-      "home_team": "St Louis Blues",
-      "commence_time": "2026-11-29T00:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "7:40 PM ET",
-      "away_team": "New York Islanders",
-      "home_team": "Philadelphia Flyers",
-      "commence_time": "2026-11-29T00:40:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "8:10 PM ET",
-      "away_team": "Indiana Pacers",
-      "home_team": "Chicago Bulls",
-      "commence_time": "2026-11-29T01:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "8:10 PM ET",
-      "away_team": "Oklahoma City Thunder",
-      "home_team": "Milwaukee Bucks",
-      "commence_time": "2026-11-29T01:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "8:10 PM ET",
-      "away_team": "Utah Mammoth",
-      "home_team": "Dallas Stars",
-      "commence_time": "2026-11-29T01:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "8:40 PM ET",
-      "away_team": "Philadelphia 76ers",
-      "home_team": "Houston Rockets",
-      "commence_time": "2026-11-29T01:40:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "9:10 PM ET",
-      "away_team": "Anaheim Ducks",
-      "home_team": "Los Angeles Kings",
-      "commence_time": "2026-11-29T02:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "9:10 PM ET",
-      "away_team": "San Jose Sharks",
-      "home_team": "Colorado Avalanche",
-      "commence_time": "2026-11-29T02:10:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "10:10 PM ET",
-      "away_team": "Edmonton Oilers",
-      "home_team": "Seattle Kraken",
-      "commence_time": "2026-11-29T03:10:00Z"
-    },
     {
       "league": "NFL",
       "time": "1:00 PM ET",
@@ -171,11 +45,39 @@
       "commence_time": "2026-11-29T18:00:00Z"
     },
     {
+      "league": "NHL",
+      "time": "2:10 PM ET",
+      "away_team": "Minnesota Wild",
+      "home_team": "Chicago Blackhawks",
+      "commence_time": "2026-11-29T19:10:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "3:40 PM ET",
+      "away_team": "Miami Heat",
+      "home_team": "Cleveland Cavaliers",
+      "commence_time": "2026-11-29T20:40:00Z"
+    },
+    {
       "league": "NFL",
       "time": "4:05 PM ET",
       "away_team": "New England Patriots",
       "home_team": "Los Angeles Chargers",
       "commence_time": "2026-11-29T21:05:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "4:10 PM ET",
+      "away_team": "Boston Celtics",
+      "home_team": "San Antonio Spurs",
+      "commence_time": "2026-11-29T21:10:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "4:10 PM ET",
+      "away_team": "Los Angeles Lakers",
+      "home_team": "Memphis Grizzlies",
+      "commence_time": "2026-11-29T21:10:00Z"
     },
     {
       "league": "NFL",
@@ -192,11 +94,67 @@
       "commence_time": "2026-11-29T21:25:00Z"
     },
     {
+      "league": "NHL",
+      "time": "5:00 PM ET",
+      "away_team": "Vancouver Canucks",
+      "home_team": "Boston Bruins",
+      "commence_time": "2026-11-29T22:00:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "5:10 PM ET",
+      "away_team": "Phoenix Suns",
+      "home_team": "Utah Jazz",
+      "commence_time": "2026-11-29T22:10:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "6:10 PM ET",
+      "away_team": "Atlanta Hawks",
+      "home_team": "New York Knicks",
+      "commence_time": "2026-11-29T23:10:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "6:10 PM ET",
+      "away_team": "Denver Nuggets",
+      "home_team": "Toronto Raptors",
+      "commence_time": "2026-11-29T23:10:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "6:10 PM ET",
+      "away_team": "Orlando Magic",
+      "home_team": "Detroit Pistons",
+      "commence_time": "2026-11-29T23:10:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "6:10 PM ET",
+      "away_team": "New Orleans Pelicans",
+      "home_team": "Portland Trail Blazers",
+      "commence_time": "2026-11-29T23:10:00Z"
+    },
+    {
       "league": "NFL",
       "time": "8:20 PM ET",
       "away_team": "Las Vegas Raiders",
       "home_team": "Cleveland Browns",
       "commence_time": "2026-11-30T01:20:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "8:40 PM ET",
+      "away_team": "Los Angeles Clippers",
+      "home_team": "Golden State Warriors",
+      "commence_time": "2026-11-30T01:40:00Z"
+    },
+    {
+      "league": "NBA",
+      "time": "9:10 PM ET",
+      "away_team": "Minnesota Timberwolves",
+      "home_team": "Sacramento Kings",
+      "commence_time": "2026-11-30T02:10:00Z"
     },
     {
       "league": "NFL",
