@@ -1,69 +1,27 @@
 {
-  "date": "December 07, 2026",
-  "generated_at": "2026-12-07T14:55:43.880227",
+  "date": "December 08, 2026",
+  "generated_at": "2026-12-08T15:18:12.169531",
   "games": [
     {
       "league": "NHL",
-      "time": "1:10 PM ET",
-      "away_team": "Colorado Avalanche",
-      "home_team": "New York Islanders",
-      "commence_time": "2026-12-07T18:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "7:10 PM ET",
-      "away_team": "Miami Heat",
-      "home_team": "Indiana Pacers",
-      "commence_time": "2026-12-08T00:10:00Z"
+      "time": "7:07 PM ET",
+      "away_team": "New York Rangers",
+      "home_team": "Carolina Hurricanes",
+      "commence_time": "2026-12-09T00:07:00Z"
     },
     {
       "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "Columbus Blue Jackets",
-      "home_team": "Tampa Bay Lightning",
-      "commence_time": "2026-12-08T00:10:00Z"
+      "time": "7:08 PM ET",
+      "away_team": "Boston Bruins",
+      "home_team": "Florida Panthers",
+      "commence_time": "2026-12-09T00:08:00Z"
     },
     {
       "league": "NHL",
-      "time": "7:10 PM ET",
-      "away_team": "New Jersey Devils",
-      "home_team": "New York Rangers",
-      "commence_time": "2026-12-08T00:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "7:40 PM ET",
-      "away_team": "Charlotte Hornets",
-      "home_team": "Toronto Raptors",
-      "commence_time": "2026-12-08T00:40:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "8:10 PM ET",
-      "away_team": "Brooklyn Nets",
-      "home_team": "Chicago Bulls",
-      "commence_time": "2026-12-08T01:10:00Z"
-    },
-    {
-      "league": "NBA",
-      "time": "8:10 PM ET",
-      "away_team": "Golden State Warriors",
-      "home_team": "New Orleans Pelicans",
-      "commence_time": "2026-12-08T01:10:00Z"
-    },
-    {
-      "league": "NFL",
-      "time": "8:15 PM ET",
-      "away_team": "Dallas Cowboys",
-      "home_team": "Seattle Seahawks",
-      "commence_time": "2026-12-08T01:15:00Z"
-    },
-    {
-      "league": "NHL",
-      "time": "9:10 PM ET",
-      "away_team": "Washington Capitals",
-      "home_team": "Vancouver Canucks",
-      "commence_time": "2026-12-08T02:10:00Z"
+      "time": "7:09 PM ET",
+      "away_team": "Vegas Golden Knights",
+      "home_team": "Montréal Canadiens",
+      "commence_time": "2026-12-09T00:09:00Z"
     },
     {
       "league": "NBA",
@@ -73,11 +31,60 @@
       "commence_time": "2026-12-09T00:10:00Z"
     },
     {
+      "league": "NHL",
+      "time": "7:10 PM ET",
+      "away_team": "Anaheim Ducks",
+      "home_team": "Ottawa Senators",
+      "commence_time": "2026-12-09T00:10:00Z"
+    },
+    {
+      "league": "NHL",
+      "time": "7:10 PM ET",
+      "away_team": "Philadelphia Flyers",
+      "home_team": "Winnipeg Jets",
+      "commence_time": "2026-12-09T00:10:00Z"
+    },
+    {
+      "league": "NHL",
+      "time": "7:40 PM ET",
+      "away_team": "Chicago Blackhawks",
+      "home_team": "Pittsburgh Penguins",
+      "commence_time": "2026-12-09T00:40:00Z"
+    },
+    {
+      "league": "NHL",
+      "time": "8:08 PM ET",
+      "away_team": "Edmonton Oilers",
+      "home_team": "Minnesota Wild",
+      "commence_time": "2026-12-09T01:08:00Z"
+    },
+    {
+      "league": "NHL",
+      "time": "8:09 PM ET",
+      "away_team": "Colorado Avalanche",
+      "home_team": "St Louis Blues",
+      "commence_time": "2026-12-09T01:09:00Z"
+    },
+    {
+      "league": "NHL",
+      "time": "8:10 PM ET",
+      "away_team": "Nashville Predators",
+      "home_team": "Calgary Flames",
+      "commence_time": "2026-12-09T01:10:00Z"
+    },
+    {
       "league": "NBA",
       "time": "9:40 PM ET",
       "away_team": "San Antonio Spurs",
       "home_team": "Memphis Grizzlies",
       "commence_time": "2026-12-09T02:40:00Z"
+    },
+    {
+      "league": "NHL",
+      "time": "10:10 PM ET",
+      "away_team": "Seattle Kraken",
+      "home_team": "San Jose Sharks",
+      "commence_time": "2026-12-09T03:10:00Z"
     },
     {
       "league": "NFL",
