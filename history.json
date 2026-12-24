@@ -10,7 +10,7 @@
     "best_month_units": 12.4,
     "worst_month_units": -3.8,
     "avg_daily_units": 0.85,
-    "days_recorded": 259
+    "days_recorded": 260
   },
   "daily": [
     {
@@ -1305,6 +1305,11 @@
     },
     {
       "date": "2026-12-22",
+      "units": 0.0,
+      "cumulative": 48.51
+    },
+    {
+      "date": "2026-12-23",
       "units": 0.0,
       "cumulative": 48.51
     }
