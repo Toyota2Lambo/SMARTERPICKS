@@ -1,14 +1,7 @@
 {
-  "date": "December 24, 2026",
-  "generated_at": "2026-12-24T11:16:18.838159",
+  "date": "December 25, 2026",
+  "generated_at": "2026-12-25T11:24:40.314748",
   "games": [
-    {
-      "league": "NFL",
-      "time": "8:15 PM ET",
-      "away_team": "Houston Texans",
-      "home_team": "Philadelphia Eagles",
-      "commence_time": "2026-12-25T01:15:00Z"
-    },
     {
       "league": "NBA",
       "time": "12:00 PM ET",
