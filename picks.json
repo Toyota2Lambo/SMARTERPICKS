@@ -1,6 +1,6 @@
 {
-  "date": "December 25, 2026",
-  "date_short": "12-25",
+  "date": "December 26, 2026",
+  "date_short": "12-26",
   "sport_summary": "Today's picks are being updated \u2014 check back shortly.",
   "picks": [
     {
@@ -20,6 +20,6 @@
       "is_premium": false
     }
   ],
-  "generated_at": "2026-12-25T11:24:40.876471",
-  "generated_at_readable": "December 25, 2026 at 06:24 AM ET"
+  "generated_at": "2026-12-26T10:52:30.933591",
+  "generated_at_readable": "December 26, 2026 at 05:52 AM ET"
 }
